@@ -1,0 +1,177 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f2f5;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        /* Top section with profile circle and about text */
+        .top-section {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 30px;
+            background-color: #87ceeb;
+            padding: 30px;
+            border-radius: 15px;
+            border: 3px solid #d63384;
+            align-items: center;
+        }
+
+        .profile-circle {
+            width: 150px;
+            height: 150px;
+            background-color: #b8d4f0;
+            border: 3px solid #d63384;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #666;
+            text-align: center;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23666"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>');
+            background-size: 60px;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .about-section {
+            background-color: transparent;
+        }
+
+        .about-section h2 {
+            color: #d63384;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .about-section h3 {
+            color: #333;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .about-section p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Bottom section with hobbies and aspirations */
+        .bottom-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .section-box {
+            background-color: #87ceeb;
+            padding: 25px;
+            border-radius: 15px;
+            border: 3px solid #d63384;
+            min-height: 200px;
+        }
+
+        .section-box h2 {
+            color: #d63384;
+            font-size: 22px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .hobby-item {
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+        }
+
+        .hobby-item h3 {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .hobby-item p, .section-box p {
+            color: #555;
+            line-height: 1.5;
+            font-size: 15px;
+        }
+
+        .aspiration-item {
+            padding: 10px;
+            background-color: rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .aspiration-item h3 {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .top-section {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .profile-circle {
+                margin: 0 auto;
+                width: 120px;
+                height: 120px;
+            }
+
+            .bottom-section {
+                grid-template-columns: 1fr;
+            }
+
+            .section-box {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .top-section {
+                padding: 15px;
+            }
+
+            .profile-circle {
+                width: 100px;
+                height: 100px;
+            }
+
+            .about-section h2 {
+                font-size: 20px;
+            }
+
+            .section-box h2 {
+                font-size: 18px;
+            }
+        }
